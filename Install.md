@@ -42,3 +42,24 @@ You can verify whether ANN-SoLo has been installed correctly using the `ann_solo
     ann_solo -h
 
 Congratulations! You can now start using ANN-SoLo to process your proteomics data.
+
+# Dependencies
+
+ANN-SoLo has the following dependencies:
+
+- [ConfigArgParse](https://github.com/bw2/ConfigArgParse)
+- [Cython](https://cython.org/)
+- [Faiss](https://github.com/facebookresearch/faiss)
+- [Joblib](https://joblib.readthedocs.io/)
+- [Matplotlib](http://matplotlib.org/)
+- [mmh3](https://pypi.org/project/mmh3/)
+- [Numba](http://numba.pydata.org/)
+- [NumExpr](https://github.com/pydata/numexpr)
+- [NumPy](https://www.numpy.org/)
+- [Pandas](https://pandas.pydata.org/)
+- [Pyteomics](http://pyteomics.readthedocs.io/)
+- [SciPy](https://www.scipy.org/)
+- [spectrum_utils](https://github.com/bittremieux/spectrum_utils)
+- [tqdm](https://tqdm.github.io/)
+
+See above for the recommended way to install these dependencies using conda. Any missing dependencies will be automatically installed when you install ANN-SoLo via `pip`.
