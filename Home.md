@@ -2,7 +2,7 @@
 
 # User's guide
 
-- Installing ANN-SoLo
+- [Installing ANN-SoLo](Install.md)
 - Running ANN-SoLo
 - Plotting SSMs
 - ANN-SoLo options
