@@ -7,7 +7,7 @@
 
 # Installation
 
-We recommend using [conda](https://docs.conda.io/] to create a separate conda environment for ANN-SoLo:
+We recommend using [conda](https://docs.conda.io/) to create a separate conda environment for ANN-SoLo:
 
     conda create -n ann_solo python=3.7
 
