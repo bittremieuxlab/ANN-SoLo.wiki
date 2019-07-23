@@ -16,7 +16,7 @@ The input and output files need to be specified in the following order:
 
 # General parameters
 
-- `h`/`--help`:Show the help message with command-line argument information and exit.
+- `h`/`--help`: Show the help message with command-line argument information and exit.
 - `-c`/`--config`: The path of the configuration file.
 
 # Search settings
