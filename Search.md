@@ -91,7 +91,7 @@ Specifically, we will use the [MassIVE-KB peptide spectral library](https://mass
         Total Run Time = 988 seconds.
         SpectraST finished at Tue Mar 13 15:04:09 2018 without error.
     
-    - Add decoy spectra. (Attention: This will take pretty long for such a large spectral library.)
+    - Add decoy spectra. (Note: This will take a pretty long time for such a large spectral library.)
     
     `spectrast -cAD -cc -cy1 -cNmassivekb_20171127_targetdecoy massivekb_20171127_unique.splib`
 
@@ -147,7 +147,7 @@ Besides the spectral library file you will also need a spectral data file that c
 
 Here we will use a file from the [Kim draft human proteome](http://www.nature.com/doifinder/10.1038/nature13302) that has already been converted to an MGF file.
 
-To avoid having to specify multiple command-line arguments we will use the following config file that is appropriate for the Kim data set instead:
+To avoid having to specify multiple command-line arguments instead we will use the following config file that is appropriate for the Kim data set:
 
     [preprocessing]
     resolution = 4
@@ -250,7 +250,9 @@ Next, we will run ANN-SoLo:
     2019-08-06 10:21:18,967 [INFO/MainProcess] spectral_library.search : 4756 spectra identified after the open search
     2019-08-06 10:21:18,991 [INFO/MainProcess] writer.write_mztab : Save identifications to file Adult_Adrenalgland_Gel_Elite_49_f02.mztab
 
-2. Subsequent searches will re-use the ANN index. For example, this way processing of other files in the Kim draft human proteome data set will be very fast.
+2. Subsequent searches will re-use the ANN index. For example, this way processing other files in the Kim draft human proteome data set will be very fast.
+
+`ann_solo -c kim2014.ini massivekb_20171127_targetdecoy.splib Adult_Adrenalgland_Gel_Elite_49_f02.mztab.mgf Adult_Adrenalgland_Gel_Elite_49_f02.mztab.mztab`
 
     2019-08-06 10:34:14,072 [DEBUG/MainProcess] reader.__init__ : Load the spectral library configuration
     2019-08-06 10:34:32,757 [INFO/MainProcess] spectral_library.search : Process file Adult_Adrenalgland_Gel_Elite_49_f02.mgf
