@@ -5,7 +5,7 @@
 - [Installing ANN-SoLo](Install)
 - [Quickstart](Quickstart)
 - [Running ANN-SoLo](Search)
-- Plotting SSMs
+- [Plotting SSMs](Plot)
 - [ANN-SoLo parameters](Parameters)
 
 # References
