@@ -3,11 +3,11 @@
 - Python version: ANN-SoLo requires Python 3.6 or higher.
 - Operating system
     - CPU version: Linux and OS X.
-    - GPU version: Linux, using an Nvidia CUDA-enabled GPU device.
+    - GPU version: Linux, using an NVIDIA CUDA-enabled GPU device.
 
 # Installation
 
-We recommend using [conda](https://docs.conda.io/) to create a separate conda environment for ANN-SoLo:
+We recommend using [conda](https://docs.conda.io/) to create a separate environment for ANN-SoLo:
 
     conda create -n ann_solo python=3.7
 
@@ -15,7 +15,7 @@ Next, activate this environment:
 
     conda activate ann_solo
 
-NumPy needs to be available before ANN-SoLo can be installed. We will install the other dependencies at the same time as well:
+NumPy needs to be available _before_ ANN-SoLo can be installed, whereas the other dependencies can be automatically installed while you install ANN-SoLo. Here we will explicitly install all dependencies from the appropriate conda channels simultaneously:
 
     conda install configargparse cython joblib matplotlib numba numexpr numpy pandas pyteomics scipy spectrum_utils tqdm -c defaults -c bioconda -c conda-forge
 

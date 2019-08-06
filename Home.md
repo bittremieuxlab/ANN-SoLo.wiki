@@ -3,7 +3,8 @@
 # User's guide
 
 - [Installing ANN-SoLo](Install)
-- Running ANN-SoLo
+- [Quickstart](Quickstart)
+- [Running ANN-SoLo](Search)
 - Plotting SSMs
 - [ANN-SoLo parameters](Parameters)
 
