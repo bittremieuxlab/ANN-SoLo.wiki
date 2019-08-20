@@ -5,6 +5,7 @@
 - [Installing ANN-SoLo](Install)
 - [Quickstart](Quickstart)
 - [Running ANN-SoLo](Search)
+- [mzTab output](Output)
 - [Plotting SSMs](Plot)
 - [ANN-SoLo parameters](Parameters)
 
