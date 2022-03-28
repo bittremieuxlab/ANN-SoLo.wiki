@@ -1,6 +1,6 @@
 # Requirements
 
-- Python version: ANN-SoLo requires Python 3.6 or higher.
+- Python version: ANN-SoLo requires Python version 3.6 to 3.9. Python 3.10 and newer are currently not supported yet.
 - Operating system
     - CPU version: Linux and OS X.
     - GPU version: Linux, using an NVIDIA CUDA-enabled GPU device.
